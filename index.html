@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta name="description" content="CVC Farms — premium pigs, chickens, turkeys, fresh fish and frozen chicken in Ogbaku, Enugu State, Nigeria." />
+  <title>CVC Farms — Fresh From Our Farm</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="announcement"><span>🐓</span><p>Farm-fresh delivery across Enugu State</p><a href="#products">Shop now <span>→</span></a></div>
+
+  <header class="header" id="header">
+    <a class="brand" href="#" aria-label="CVC Farms home">
+      <span class="brand-mark">CVC</span>
+      <span><strong>CVC FARMS</strong><small>Ogbaku · Enugu</small></span>
+    </a>
+    <nav class="nav" id="nav" aria-label="Main navigation">
+      <a class="active" href="#">Home</a><a href="#products">Shop</a><a href="#about">Our Farm</a><a href="#journal">Journal</a>
+    </nav>
+    <div class="header-actions">
+      <button class="icon-btn" id="searchBtn" aria-label="Search">⌕</button>
+      <button class="cart-btn" id="cartBtn" aria-label="Open cart"><span>Bag</span><b id="cartCount">0</b></button>
+      <button class="menu-btn" id="menuBtn" aria-label="Open menu"><i></i><i></i></button>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="hero-content reveal">
+        <div class="eyebrow"><span></span> Naturally raised · Carefully handled</div>
+        <h1>Good food starts<br />at the <em>farm.</em></h1>
+        <p>Premium pigs, poultry, fresh fish and quality frozen chicken—raised and delivered with care from CVC Farms, Ogbaku.</p>
+        <div class="hero-actions"><a class="btn primary" href="#products">Explore our produce <span>↗</span></a><a class="text-link" href="#about">Meet CVC Farms <span>→</span></a></div>
+        <div class="trust-row">
+          <div class="avatars"><img src="https://images.unsplash.com/photo-1500648767791-00dcc994a43e?w=80&h=80&fit=crop" alt="" /><img src="https://images.unsplash.com/photo-1494790108377-be9c29b29330?w=80&h=80&fit=crop" alt="" /><img src="https://images.unsplash.com/photo-1506794778202-cad84cf45f1d?w=80&h=80&fit=crop" alt="" /></div>
+          <div><b>Trusted by local families</b><small>★★★★★ <span>Freshness guarantee</span></small></div>
+        </div>
+      </div>
+      <div class="hero-visual reveal">
+        <div class="hero-ring"></div>
+        <div class="hero-image-wrap"><img src="https://images.unsplash.com/photo-1560493676-04071c5f467b?w=1200&h=1400&fit=crop" alt="Green farmland at CVC Farms" /></div>
+        <div class="floating-card"><span class="leaf">◒</span><div><small>Today’s harvest</small><strong>100% Farm Fresh</strong></div></div>
+        <div class="organic-seal"><span>CVC</span><small>FARM<br />FRESH</small></div>
+      </div>
+    </section>
+
+    <section class="ticker" aria-label="Our farm produce"><div><span>🐖 Pigs</span><i>✦</i><span>🐔 Chickens</span><i>✦</i><span>🦃 Turkeys</span><i>✦</i><span>🐟 Fresh fish</span><i>✦</i><span>❄️ Frozen chicken</span><i>✦</i></div></section>
+
+    <section class="section products" id="products">
+      <div class="section-heading reveal"><div><div class="eyebrow"><span></span> From our farm</div><h2>Fresh favourites</h2></div><a class="text-link" href="#productGrid">View all produce <span>→</span></a></div>
+      <div class="filters reveal" role="group" aria-label="Filter products"><button class="filter active" data-filter="all">All produce</button><button class="filter" data-filter="live">Live animals</button><button class="filter" data-filter="fish">Fish</button><button class="filter" data-filter="frozen">Frozen foods</button></div>
+      <div class="product-grid" id="productGrid"></div>
+    </section>
+
+    <section class="story" id="about">
+      <div class="story-image reveal"><img src="https://images.unsplash.com/photo-1500595046743-cd271d694d30?w=1100&h=1000&fit=crop" alt="Healthy livestock on a green farm" /><div class="story-badge"><strong>One</strong><span>farm, many<br />fresh choices</span></div></div>
+      <div class="story-content reveal"><div class="eyebrow"><span></span> The CVC promise</div><h2>Honest farming.<br /><em>Healthy food.</em></h2><p>At CVC Farms in Ogbaku, Enugu State, we combine attentive care, responsible practices and an uncompromising respect for quality.</p>
+        <div class="features"><div><b>01</b><span><strong>Carefully raised</strong><small>With proper feed and attentive farm care.</small></span></div><div><b>02</b><span><strong>Quality checked</strong><small>Selected for freshness, size and consistency.</small></span></div><div><b>03</b><span><strong>Handled locally</strong><small>From our farm to your family in Enugu State.</small></span></div></div>
+        <a class="btn dark" href="#journal">Discover our story <span>↗</span></a>
+      </div>
+    </section>
+
+    <section class="section journal" id="journal">
+      <div class="section-heading reveal"><div><div class="eyebrow"><span></span> Farm journal</div><h2>Stories & fresh ideas</h2></div><a class="text-link" href="#">View journal <span>→</span></a></div>
+      <div class="article-grid">
+        <article class="article featured reveal"><a href="#"><img src="https://images.unsplash.com/photo-1548550023-2bdb3c5beed7?w=900&h=700&fit=crop" alt="Healthy chickens" /><div class="article-body"><small>FARM GUIDES · 6 MIN READ</small><h3>How to choose healthy live chickens</h3><p>Simple signs of quality, activity and good farm care.</p><span>Read article →</span></div></a></article>
+        <article class="article reveal"><a href="#"><img src="https://images.unsplash.com/photo-1498837167922-ddd27525d352?w=900&h=700&fit=crop" alt="Healthy cooking ingredients" /><div class="article-body"><small>FOOD & KITCHEN · 4 MIN READ</small><h3>Smart ways to store frozen chicken</h3><p>Keep every cut fresh, safe and ready for your next meal.</p><span>Read article →</span></div></a></article>
+        <article class="article reveal"><a href="#"><img src="https://images.unsplash.com/photo-1534043464124-3be32fe000c9?w=900&h=700&fit=crop" alt="Fresh fish" /><div class="article-body"><small>FISHERY NOTES · 5 MIN READ</small><h3>Freshness matters: choosing table fish</h3><p>What to look for when buying fresh fish for the family.</p><span>Read article →</span></div></a></article>
+      </div>
+    </section>
+
+    <section class="cta"><div class="cta-content reveal"><div class="eyebrow light"><span></span> Fresh produce awaits</div><h2>From Ogbaku to<br />your table.</h2><p>Tell us what you need. Our farm team will confirm availability and arrange the next step.</p><a class="btn cream" id="whatsappCTA" href="#">Chat with CVC Farms <span>↗</span></a></div><div class="cta-art reveal"><div class="sun"></div><div class="hill one"></div><div class="hill two"></div><span class="bird b1">⌁</span><span class="bird b2">⌁</span></div></section>
+  </main>
+
+  <footer><div class="footer-main"><div><a class="brand footer-brand" href="#"><span class="brand-mark">CVC</span><span><strong>CVC FARMS</strong><small>Ogbaku · Enugu</small></span></a><p>Premium farm produce from Ogbaku, Enugu State, Nigeria.</p></div><div><h4>Explore</h4><a href="#products">Shop produce</a><a href="#about">Our farm</a><a href="#journal">Farm journal</a></div><div><h4>Visit</h4><p>Ogbaku<br />Enugu State, Nigeria</p></div><div><h4>Contact</h4><a id="footerWhatsApp" href="#">WhatsApp us</a><a href="mailto:hello@cvcfarms.ng">hello@cvcfarms.ng</a></div></div><div class="footer-bottom"><span>© 2026 CVC Farms</span><span>Fresh • Local • Trusted</span></div></footer>
+
+  <div class="overlay" id="overlay"></div>
+  <aside class="cart-drawer" id="cartDrawer" aria-label="Shopping cart"><div class="drawer-header"><div><small>YOUR BAG</small><h3>Farm selection</h3></div><button class="close-btn" id="closeCart" aria-label="Close cart">×</button></div><div id="cartItems" class="cart-items"><div class="empty-cart"><span>🧺</span><h4>Your bag is empty</h4><p>Add some farm-fresh favourites.</p></div></div><div class="cart-footer" id="cartFooter"><div><span>Estimated total</span><strong id="cartTotal">₦0</strong></div><button class="btn primary full" id="checkoutBtn">Request order <span>→</span></button></div></aside>
+
+  <div class="search-modal" id="searchModal"><button class="close-btn" id="closeSearch">×</button><label for="searchInput">What are you looking for?</label><div><input id="searchInput" type="search" placeholder="Try “chicken” or “fish”" /><button id="searchGo">Search</button></div></div>
+  <div class="toast" id="toast"><span>✓</span><p>Added to your bag</p></div>
+  <script src="script.js"></script>
+</body>
+</html>
