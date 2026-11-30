@@ -1,0 +1,2 @@
+/* Poultry market prices and Broiler/Turkey presentation */
+.product-card[data-product="broiler"] .product-image{background:#edf0dc}.product-card[data-product="broiler"] .tag{background:var(--lime)}.product-card[data-product="turkey"] .tag{background:var(--orange);color:#fff}.market-price-note{margin:-8px 0 16px;color:#738179;font-size:11px}.market-price-note b{color:var(--forest)}
