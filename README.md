@@ -23,7 +23,9 @@ Both numbers support WhatsApp chat and phone calls:
 - +234 803 568 1385 — [WhatsApp](https://wa.me/2348035681385) · [Call](tel:+2348035681385)
 - +234 803 548 7972 — [WhatsApp](https://wa.me/2348035487972) · [Call](tel:+2348035487972)
 
-The `get-started.html` farm page includes direct WhatsApp and call buttons for both contacts, a farm story, and an interactive photo gallery.
+## Pig photo credit
+
+The pig product card and details use [File:Pig.jpg on Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Pig.jpg), licensed under [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/). The image is served from Wikimedia Commons. Attribution is also shown in the pig details view.
 
 ## Checkout and payments
 
