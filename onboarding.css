@@ -1,0 +1,2 @@
+/* Onboarding link injected beside account access in the storefront header. */
+.get-started-link{height:42px;padding:0 14px;display:inline-flex;align-items:center;border-radius:24px;background:var(--lime);color:var(--ink);font-size:12px;font-weight:800;white-space:nowrap}.get-started-link:hover{background:#cbd45c}@media(max-width:700px){.get-started-link{height:38px;padding:0 9px;font-size:10px}}@media(max-width:370px){.get-started-link{font-size:9px;padding:0 7px}}
