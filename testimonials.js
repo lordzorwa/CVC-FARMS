@@ -1,17 +1,17 @@
-const testimonials=[
- {name:'Adaeze Nwankwo',place:'Enugu',quote:'I like being able to ask about what is available before making plans. The farm team made the ordering steps clear.',skin:'#8b5239',hair:'#251914',style:0},
- {name:'Chinedu Okafor',place:'Ogbaku',quote:'A useful local option when looking for poultry. I would check stock and size with the farm before pickup.',skin:'#70432f',hair:'#211915',style:1},
- {name:'Amara Eze',place:'Awka',quote:'The product selection is easy to understand, and contacting the farm directly makes it simple to ask questions.',skin:'#9b6045',hair:'#201715',style:2},
- {name:'Kofi Mensah',place:'Accra',quote:'I appreciate seeing the farm location and having a direct way to ask about current availability and delivery.',skin:'#80503a',hair:'#171513',style:1},
- {name:'Ngozi Okeke',place:'Enugu',quote:'The farm team explained the order details clearly. It is helpful to confirm the final price before arranging delivery.',skin:'#74432f',hair:'#1e1715',style:2},
- {name:'Amina Yusuf',place:'Abuja',quote:'I found the product categories straightforward and could quickly see how to get in touch with the farm.',skin:'#9a6248',hair:'#251915',style:0},
- {name:'Tunde Adeyemi',place:'Lagos',quote:'The WhatsApp contact makes it easy to ask about sizes, quantities and what is currently in stock.',skin:'#75442f',hair:'#191411',style:1},
- {name:'Zanele Dlamini',place:'Johannesburg',quote:'A warm, welcoming farm website. I like that the farm confirms availability and order details directly.',skin:'#8d5741',hair:'#211716',style:2},
- {name:'Kwame Boateng',place:'Kumasi',quote:'Good to see a local farm listing its actual products. The ordering information is clear and easy to follow.',skin:'#70432f',hair:'#171311',style:1},
- {name:'Chiamaka Obi',place:'Owerri',quote:'The farm introduction gives useful context, and the contact options make it easy to ask a question before buying.',skin:'#a0664a',hair:'#281a16',style:0}
-];
-function avatarData(person){const curls=person.style===2?'<path d="M22 43c-8-19 2-33 18-33 16 0 25 14 18 33l-4-10-4 5-5-8-5 8-5-7-5 8-4-6z" fill="'+person.hair+'"/>':person.style===1?'<path d="M23 39c-5-16 2-29 17-29 16 0 22 12 18 29l-5-9-5 4-5-8-5 7-5-7-6 10z" fill="'+person.hair+'"/>':'<path d="M22 42c-8-18 2-32 18-32 16 0 25 14 18 32l-5-9-5 6-5-8-5 8-5-7-5 8z" fill="'+person.hair+'"/>';const svg=`<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 80 80"><defs><linearGradient id="b" x2="0" y2="1"><stop stop-color="#e6d9bb"/><stop offset="1" stop-color="#91a879"/></linearGradient></defs><rect width="80" height="80" rx="40" fill="url(#b)"/><path d="M7 80c2-20 14-29 33-29s31 9 33 29" fill="#${['315f50','a84e36','496d8a','7b5b79'][person.style%4]}"/><ellipse cx="40" cy="40" rx="19" ry="23" fill="${person.skin}"/>${curls}<path d="M30 40h3m14 0h3" stroke="#241714" stroke-width="3" stroke-linecap="round"/><path d="M35 51q5 4 10 0" fill="none" stroke="#602e2a" stroke-width="2" stroke-linecap="round"/></svg>`;return `data:image/svg+xml;charset=UTF-8,${encodeURIComponent(svg)}`}
-const track=document.getElementById('testimonialTrack');
-if(track){track.innerHTML=testimonials.map((item,index)=>`<article class="testimonial-card"><div class="testimonial-top"><img src="${avatarData(item)}" alt="Generated illustrative avatar for fictional sample ${item.name}"/><div><b>${item.name}</b><small>${item.place} · Fictional sample</small></div><span class="quote-mark">“</span></div><div class="testimonial-stars" aria-label="Illustrative five-star rating">★★★★★</div><p>${item.quote}</p><small class="testimonial-sample-label">DESIGN PREVIEW · NOT A VERIFIED REVIEW</small></article>`).join('')}
-document.getElementById('testimonialPrev')?.addEventListener('click',()=>track?.scrollBy({left:-340,behavior:'smooth'}));
-document.getElementById('testimonialNext')?.addEventListener('click',()=>track?.scrollBy({left:340,behavior:'smooth'}));
+// Keep the customer-feedback area honest: never publish invented reviews or identities.
+const section=document.getElementById('testimonials');
+if(section){
+  section.innerHTML=`
+    <div class="testimonials-heading">
+      <div class="eyebrow"><span></span> Real customers · Real experiences</div>
+      <h2>Your experience<br><em>matters to us.</em></h2>
+      <p>We’re making room for genuine feedback from people who have actually bought from CVC Farms. We won’t publish made-up names, reviews or customer photos.</p>
+    </div>
+    <div class="testimonial-track" aria-label="How CVC Farms serves customers">
+      <article class="testimonial-card"><span class="trust-icon" aria-hidden="true">🌱</span><h3>Farm produce</h3><p>Browse our current selection of pigs, broiler chickens, turkeys, fresh catfish and frozen chicken.</p></article>
+      <article class="testimonial-card"><span class="trust-icon" aria-hidden="true">💬</span><h3>Direct answers</h3><p>Ask our team about stock, size, price and delivery. We confirm the details with you before an order is finalised.</p></article>
+      <article class="testimonial-card"><span class="trust-icon" aria-hidden="true">📍</span><h3>Rooted in Ogbaku</h3><p>CVC Farms is based in Ogbaku, Enugu State, Nigeria. Contact us directly by WhatsApp or phone.</p></article>
+    </div>
+    <div class="testimonial-disclosure"><span>Have ordered from us? We’d love to hear your honest feedback:</span><a href="https://wa.me/2348035681385?text=Hello%20CVC%20Farms%2C%20I%20would%20like%20to%20share%20feedback%20about%20my%20order." target="_blank" rel="noopener noreferrer">WhatsApp +234 803 568 1385</a><a href="https://wa.me/2348035487972?text=Hello%20CVC%20Farms%2C%20I%20would%20like%20to%20share%20feedback%20about%20my%20order." target="_blank" rel="noopener noreferrer">WhatsApp +234 803 548 7972</a></div>
+    <div class="feedback-cta"><a class="btn primary" href="#products">Explore farm produce <span>↗</span></a><small>Customer reviews and photos will be added only with permission.</small></div>`;
+}
